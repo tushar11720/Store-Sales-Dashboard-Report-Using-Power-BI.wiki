@@ -1,4 +1,4 @@
-# Store Sales 
+# Store Sales Dashboard Using Power BI
 
 ## Introduction
 
@@ -52,6 +52,13 @@ The project involved the following data preparation processes:
 To access and explore the Store Sales Dashboard report, follow these steps:
 
 1. Clone the repository to your local machine.
-2. Open the Power BI Desktop file (`Store Sales Dashboard.pbix`) using the Power BI Desktop application.
+2. Open the Power BI Desktop file (`SAMPLE STORE.pbix`) using the Power BI Desktop application.
 3. Interact with the report by navigating through different pages and visualizations.
 4. Use the drill-through and tooltip features to gain deeper insights into the data.
+
+## Additional Resources
+
+If you're interested in learning more about Power BI and data analysis, here are some helpful resources:
+
+- **Microsoft Power BI Documentation**: https://docs.microsoft.com/en-us/power-bi/
+- **Power BI Community**: https://community.powerbi.com/
